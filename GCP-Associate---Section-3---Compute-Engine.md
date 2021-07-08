@@ -6,11 +6,11 @@
 * Manage network connectivity and configuration of your VM.
 ## Hardware Machine Family
 * General Purpose (E2, N2, N2D, N1): Best price performance ratio.
-* * Web apps, small medium databases, dev environments
+  * Web apps, small medium databases, dev environments
 * Memory Optimized (M2, M1): Ultra high memory workloads
-* * Large in-memory databases and in-memory analytics
+  * Large in-memory databases and in-memory analytics
 * Compute Optimized (C2): Compute intense workloads.
-* * Gaming applications.
+  * Gaming applications.
 ## Hardware Machine Type
 Let's take an example: **e2-standard-2**
 e2: Machine family.
