@@ -1,4 +1,4 @@
-# Section 2 - Regions and Zones
+# GCP Associate - Section 2 - Regions and Zones
 ## Challenges
 * Slow access for users from other parts of the world (high latency). You deploy in closer region from your users.
 * What if the data center crashes? One point of failure. You deploy in another zone within the same region. 
