@@ -38,4 +38,5 @@ You can make External IP static in **VPC Network -> External IP addresses**. And
 * **Startup Script**: Allows you to run command after the VM first boot.
 * **Custom Instance Templates**: Allows you to configure machine type, image, labels or startup script.
 * Instance templates are global (unless you use zonal resources in your template)
+
 [How to create VM instances](https://www.udemy.com/course/google-cloud-certification-associate-cloud-engineer/learn/lecture/25121438#overview)
