@@ -1,4 +1,4 @@
-# GCP Associate - Section 1 Notes
+# GCP Associate - Section 1 - Introduction
 ## Cloud Advantages
 * Variable vs fixed expense
 * Stop guessing capacity thanks to elasticity
